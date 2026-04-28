@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+audit_logs/*.jsonl
+audit_logs/latest_results.json
+audit_logs/
+.DS_Store
+.idea/
+.vscode/
+*.zip
+/tmp/
